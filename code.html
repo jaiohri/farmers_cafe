@@ -1,0 +1,302 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Farmer's Cafe - Artisanal Coffee &amp; Handcrafted Joy</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Work+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "on-tertiary-fixed": "#201a18",
+                            "surface-bright": "#faf9f6",
+                            "tertiary-container": "#322c29",
+                            "tertiary-fixed": "#ece0dc",
+                            "surface-variant": "#e3e2e0",
+                            "primary": "#271310",
+                            "primary-container": "#3e2723",
+                            "on-error-container": "#93000a",
+                            "tertiary-fixed-dim": "#cfc4c0",
+                            "on-surface-variant": "#504442",
+                            "outline-variant": "#d3c3c0",
+                            "on-primary": "#ffffff",
+                            "on-error": "#ffffff",
+                            "surface-container": "#efeeeb",
+                            "inverse-surface": "#2f312f",
+                            "surface-container-high": "#e9e8e5",
+                            "on-tertiary-container": "#9c938f",
+                            "on-background": "#1a1c1a",
+                            "error": "#ba1a1a",
+                            "surface-dim": "#dbdad7",
+                            "secondary-fixed": "#d5e3ff",
+                            "on-surface": "#1a1c1a",
+                            "inverse-primary": "#e3beb8",
+                            "secondary-container": "#7ab0ff",
+                            "on-primary-container": "#ae8d87",
+                            "secondary-fixed-dim": "#a6c8ff",
+                            "on-secondary": "#ffffff",
+                            "outline": "#827472",
+                            "surface-tint": "#745853",
+                            "surface-container-highest": "#e3e2e0",
+                            "error-container": "#ffdad6",
+                            "tertiary": "#1d1815",
+                            "primary-fixed-dim": "#e3beb8",
+                            "on-secondary-container": "#00417e",
+                            "primary-fixed": "#ffdad4",
+                            "on-secondary-fixed": "#001c3b",
+                            "secondary": "#1d5fa8",
+                            "on-primary-fixed": "#2b1613",
+                            "background": "#faf9f6",
+                            "surface-container-lowest": "#ffffff",
+                            "surface": "#faf9f6",
+                            "on-tertiary-fixed-variant": "#4c4542",
+                            "on-primary-fixed-variant": "#5b403c",
+                            "inverse-on-surface": "#f2f1ee",
+                            "surface-container-low": "#f4f3f1",
+                            "on-tertiary": "#ffffff",
+                            "on-secondary-fixed-variant": "#004787"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "gutter": "24px",
+                            "margin-desktop": "40px",
+                            "margin-mobile": "16px",
+                            "unit": "8px",
+                            "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                            "headline-lg-mobile": ["Bodoni Moda"],
+                            "headline-md": ["Bodoni Moda"],
+                            "display-lg": ["Bodoni Moda"],
+                            "body-lg": ["Work Sans"],
+                            "body-md": ["Work Sans"],
+                            "label-sm": ["Work Sans"],
+                            "headline-lg": ["Bodoni Moda"],
+                            "label-lg": ["Work Sans"]
+                    },
+                    "fontSize": {
+                            "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                            "display-lg": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                            "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                            "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                            "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased overflow-x-hidden selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="docked full-width top-0 sticky z-50 bg-surface/90 dark:bg-primary-container/90 backdrop-blur-md transition-all duration-300">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg font-bold text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity" href="#">
+                Farmer's Cafe
+            </a>
+<ul class="hidden md:flex gap-gutter items-center">
+<li class=""><a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#menu">Menu</a></li>
+<li class=""><a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#story">Our Story</a></li>
+<li class=""><a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#gallery">Gallery</a></li>
+<li class=""><a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#visit">Visit Us</a></li>
+</ul>
+<a class="hidden md:inline-flex items-center justify-center bg-secondary text-on-secondary font-label-lg text-label-lg px-6 py-3 rounded-lg hover:bg-secondary/90 transition-colors duration-300 active:scale-95" href="#order">
+                Order Online
+            </a>
+<button aria-label="Open menu" class="md:hidden text-primary">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] flex items-center justify-center px-margin-mobile md:px-margin-desktop py-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Interior of Farmer's Cafe showing an arched wooden ceiling hallway" class="w-full h-full object-cover object-center opacity-40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW3POzdCP9tNQwIHYbBKLyYOS59-wNOPTg9-gATyrtqvzMODGaMuxX-FwsJaDGBoUyFQsjZaCzl0XfcMnLI-TxrFcAYDLg5hwDQtUUhzrdR6qcfbfdwsmaxuRkTi4KNJ7aursXReh947wyS0MS6yslBisJcuBQAooPhRPuFDsaY5pIUNZK6KN8-B_jyn734SlfE97dnMwz4vlXk3WjlH5D0bXdmxqveqrFv5EGmHCJOjoY7HgT2bsQpOmN83BKyv7zaYAPV6mlJA">
+<div class="absolute inset-0 bg-gradient-to-b from-surface/60 via-surface/30 to-surface"></div>
+</div>
+<div class="relative z-10 text-center max-w-3xl mx-auto fade-in visible">
+<h1 class="font-display-lg text-display-lg text-primary mb-6 drop-shadow-sm">
+                    Artisanal Coffee &amp;<br>Handcrafted Joy
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl mx-auto">
+                    Experience the warmth of our local community hub. Where every cup is brewed with care and every bite tells a story of the harvest.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+<a class="inline-flex items-center justify-center bg-secondary text-on-secondary font-label-lg text-label-lg px-8 py-4 rounded-lg hover:bg-secondary/90 transition-all duration-300 shadow-sm hover:shadow-md active:scale-95 w-full sm:w-auto" href="#menu">
+                        View Menu
+                    </a>
+<a class="inline-flex items-center justify-center border border-primary text-primary font-label-lg text-label-lg px-8 py-4 rounded-lg hover:bg-primary/5 transition-all duration-300 active:scale-95 w-full sm:w-auto" href="#story">
+                        Our Story
+                    </a>
+</div>
+</div>
+</section>
+<!-- Our Story Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-lowest" id="story">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="order-2 md:order-1 fade-in visible">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6">
+                        Not Without Farmers
+                    </h2>
+<div class="space-y-4 font-body-lg text-body-lg text-on-surface-variant"><p class="">Welcome to Farmers Cafe — your cozy neighborhood spot for fresh flavors and friendly vibes. We serve handcrafted coffee, refreshing beverages, and delicious comfort bites made with quality ingredients. Whether you’re stopping in for your morning latte, a sweet treat, or a relaxing catch-up with friends, Farmers Cafe is the perfect place to unwind in South Edmonton.</p></div>
+</div>
+<div class="order-1 md:order-2 rounded-xl overflow-hidden shadow-sm fade-in visible">
+<img alt="Mural in cafe reading 'Not Without Farmers' depicting a tractor, farm, and fields" class="w-full h-auto object-cover hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhOj9jAWW4i6-Y5ElXHQg2oPO1dQo-9dr1eZP6JBp6ZThwDPDEGaayvjrNEx7jJvijTdR3JQa3aigcQu3V-AipdWyBtiOKAQ6zJqRNr7GH5pOvv-JaTVCjWk3JeYRLXFSQdZIDFuHJ-jWYNztLuTEtJXaSWhOodwj9umTieRbp2PQ79djfabFzo_XsowN9FsI7aSwrIC4OPF_OXi-WFyqNGXNNGBoJN8L3HWdC-Z-6u8nswUDKlmr2Orx4MTp8sxnqW9gSKNhBOA">
+</div>
+</div>
+</section>
+<!-- Signature Treats (Visual Menu) -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface" id="menu">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16 fade-in visible">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                        Signature Harvest
+                    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">
+                        Indulge in our carefully crafted specialties, designed to bring a touch of sweetness to your day.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Item 1 -->
+<div class="group cursor-pointer fade-in bg-surface-bright rounded-xl overflow-hidden border border-tertiary-fixed-dim hover:border-secondary-container transition-colors duration-300 visible">
+<div class="relative h-80 overflow-hidden">
+<img alt="Ice cream fruit bowl with chocolate drizzle and wafer sticks" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAShB6mr-RRiF9C2tecOUvgp0P0oGwsr0BW1t5q_NNi3cdDAGqkwVefZQNDGqToTreldKV2sYrbF_GWoA6pbaFZC82SD6GFzLXLoZA8dJtfNDHFhmd90vRNZ_hiCdyXNwe42X0QhuaGaT-cpOBojFwUk2fRIhXE0zVmtJfVUNXsMIBeZLNhAIv9ESfUXDQRu2by_8pNU7SKBZo8nHyy_r6IIv1981dZLW6Mevq3YSG01QLilmhtXBbEYqneRlKD-ri0asec9-sxqw">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<span class="text-white font-label-lg text-label-lg border border-white/50 px-4 py-2 rounded-lg backdrop-blur-sm">View Details</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md text-primary mb-2 group-hover:text-secondary transition-colors duration-300">Ice Cream Fruit Bowl</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Scoop into freshness with our chilled fruit &amp; ice cream delight.</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group cursor-pointer fade-in bg-surface-bright rounded-xl overflow-hidden border border-tertiary-fixed-dim hover:border-secondary-container transition-colors duration-300 visible" style="transition-delay: 100ms;">
+<div class="relative h-80 overflow-hidden">
+<img alt="Mango masti waffle topped with a large scoop of mango ice cream and an upside-down cone" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrBWA-bfuK8juj0JH_MdGfitddzna-9pqLTkjyk2zoh7oRKBvtNG4gH9RykT5jPE6AuT4VZmoZ6iutp21bkbeznjy4LCJfqylLGVA_QTyN3kKmPL8EUGkTpClw3jtwCxg6MoPMWORqfuveAnJWCHLnI10naWtAoQO-VyoNRaX1aTq8fk4oVOPg249IsZc1Xr4xxublcxWqRT6mSrBikx5qxq4epaT29NXn66lQZ4jGNr5JELXzi3k9sahDTN6xJzQNQ1CV36HzJQ">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<span class="text-white font-label-lg text-label-lg border border-white/50 px-4 py-2 rounded-lg backdrop-blur-sm">View Details</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md text-primary mb-2 group-hover:text-secondary transition-colors duration-300">Mango Masti Waffle</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Dive into mango madness, where juicy mango meets crispy golden waffle.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visit Us -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-low border-t border-outline-variant/30" id="visit">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="fade-in visible">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6">
+                            Visit the Cafe
+                        </h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">location_on</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface mb-1">Location</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">1648 24 St NW, Edmonton, AB T6T 1J1</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">schedule</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface mb-1">Hours</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Mon - Thu: 8am - 11pm<br>Fri - Sat: 8am - 12am<br>Sun: 8am - 11pm</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">call</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface mb-1">Contact</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">(587) 521-6666<br>hello@farmerscafe.com</p>
+</div>
+</div>
+</div>
+</div>
+<div class="h-96 bg-surface-variant rounded-xl overflow-hidden fade-in border border-outline-variant flex items-center justify-center relative shadow-sm visible">
+<!-- Abstract Map Representation -->
+<div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 2px 2px, var(--tw-colors-outline) 1px, transparent 0); background-size: 24px 24px;"></div>
+<div class="relative z-10 flex flex-col items-center">
+<span class="material-symbols-outlined text-5xl text-secondary mb-2 drop-shadow-md">pin_drop</span>
+<span class="font-label-lg text-label-lg text-on-surface bg-surface/80 backdrop-blur-sm px-4 py-1 rounded-full border border-outline-variant/50 shadow-sm" data-location="Edmonton">Farmer's Cafe</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="full-width py-12 bg-tertiary dark:bg-tertiary-container mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-start gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-8 md:mb-0">
+<a class="font-headline-md text-headline-md text-on-tertiary dark:text-on-tertiary-container block mb-4" href="#">
+                    Farmer's Cafe
+                </a>
+<p class="font-body-md text-body-md text-on-tertiary/80 dark:text-on-tertiary-container/80 max-w-xs">
+                    © 2024 Farmer's Cafe. Not Without Farmers.
+                </p>
+</div>
+<div class="flex flex-col sm:flex-row gap-8 sm:gap-16">
+<div>
+<h4 class="font-label-sm text-label-sm text-on-tertiary/50 dark:text-on-tertiary-container/50 uppercase tracking-wider mb-4">Legal</h4>
+<ul class="space-y-3">
+<li class=""><a class="font-body-md text-body-md text-on-tertiary/70 dark:text-on-tertiary-container/70 hover:text-on-tertiary dark:hover:text-on-tertiary transition-colors duration-200 focus:ring-2 focus:ring-secondary-container rounded outline-none" href="#">Privacy Policy</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-tertiary/70 dark:text-on-tertiary-container/70 hover:text-on-tertiary dark:hover:text-on-tertiary transition-colors duration-200 focus:ring-2 focus:ring-secondary-container rounded outline-none" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm text-on-tertiary/50 dark:text-on-tertiary-container/50 uppercase tracking-wider mb-4">Connect</h4>
+<ul class="space-y-3">
+<li class=""><a class="font-body-md text-body-md text-on-tertiary/70 dark:text-on-tertiary-container/70 hover:text-on-tertiary dark:hover:text-on-tertiary transition-colors duration-200 focus:ring-2 focus:ring-secondary-container rounded outline-none" href="#">Contact</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-tertiary/70 dark:text-on-tertiary-container/70 hover:text-on-tertiary dark:hover:text-on-tertiary transition-colors duration-200 focus:ring-2 focus:ring-secondary-container rounded outline-none" href="#">Instagram</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-tertiary/70 dark:text-on-tertiary-container/70 hover:text-on-tertiary dark:hover:text-on-tertiary transition-colors duration-200 focus:ring-2 focus:ring-secondary-container rounded outline-none" href="#">Facebook</a></li>
+</ul>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple Intersection Observer for fade-in animations
+        document.addEventListener("DOMContentLoaded", () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            document.querySelectorAll('.fade-in').forEach((el) => {
+                observer.observe(el);
+            });
+        });
+    </script>
+
+
+</body></html>
